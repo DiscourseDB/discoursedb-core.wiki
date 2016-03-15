@@ -1,5 +1,3 @@
-# Developer Manual
-
 This page contains instructions for DiscourseDB developers including DevOps details. Users of DiscourseDB should might want to look at the other pages provided in this wiki, in particular the [general overview and setup](https://github.com/DiscourseDB/discoursedb-core/wiki/General-Info-and-Setup) page.
 
 ## Project architecture
