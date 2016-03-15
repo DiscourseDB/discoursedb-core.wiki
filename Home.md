@@ -12,7 +12,7 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 
 ### Data Converters (I/O)
 * [discoursedb-io-wikipedia](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-wikipedia) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-wikipedia/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-wikipedia/javadoc/))
-* [discoursedb-io-bazaar](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-bazaar) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-bazaar/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-bazaar/javadoc/))
+* [discoursedb-io-bazaar](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-bazaar) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-bazaar/javadoc/))
 * [discoursedb-io-classroomsalon](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-classroomsalon) 
 * [discoursedb-io-coursera](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-coursera) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-coursera/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-coursera/javadoc/))
 * [discoursedb-io-edx](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-edx) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-edx/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-edx/javadoc/))
