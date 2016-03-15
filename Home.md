@@ -1,4 +1,4 @@
-# DiscourseDB Core
+# DiscourseDB Core Wiki
 
 This wiki contains project-level documentation for DiscourseDB. Module level documentation is provided in the README.md files in each module folder. You can navigate the wiki using the sidebar on the right.
 
