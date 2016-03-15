@@ -5,6 +5,11 @@
 * [How to build a new data converter](https://github.com/DiscourseDB/discoursedb-core/wiki/How-to-build-a-new-data-converter)
 
 ***
-### External Links
+### Development Infrastructure
 * [Jenkins CI Server](http://moon.lti.cs.cmu.edu:8080/)
 * [Artifactory](http://moon.lti.cs.cmu.edu:8081/)
+
+***
+### External Links
+* [Google Group](https://groups.google.com/forum/#!forum/discoursedb)
+* [DANCE](http://dance.cs.cmu.edu)
