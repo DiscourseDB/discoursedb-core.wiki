@@ -1,4 +1,4 @@
-### DiscourseDB requires a local database named _discoursedb_ and a user named _local_. How do I change this?
+### DiscourseDB requires a local database named _discoursedb_ and a user named _local_. How can I change this?
 
 You can provide a custom configuration by creating a custom.properties file and putting it in the classpath of your project. Details [can be found here](https://github.com/DiscourseDB/discoursedb-core/wiki/General-Info-and-Setup#configure-discoursedb).
 
