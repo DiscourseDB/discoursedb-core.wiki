@@ -12,6 +12,19 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 
 ### Data Converters (I/O)
 * [discoursedb-io-wikipedia](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-wikipedia) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-wikipedia/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-wikipedia/javadoc/))
+* [discoursedb-io-bazaar](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-bazaar) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-bazaar/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-bazaar/javadoc/))
+* [discoursedb-io-classroomsalon](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-classroomsalon) 
+* [discoursedb-io-coursera](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-coursera) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-coursera/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-coursera/javadoc/))
+* [discoursedb-io-edx](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-edx) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-edx/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-edx/javadoc/))
+* [discoursedb-io-habworlds](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-habworlds) 
+* [discoursedb-io-piazza](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-piazza) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-piazza/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-piazza/javadoc/))
+* [discoursedb-io-prosolo](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-prosolo) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-prosolo/README.md)) 
+([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-prosolo/javadoc/))
+* [discoursedb-io-tags](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-tags) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-tags/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-tags/javadoc/))
 
 ### Web API
+* [discoursedb-api-rest](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-api-rest) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-api-rest/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-api-rest/javadoc/))
+
 ### Annotation
+* [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-annotation/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
+* [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-annotation-ui/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
