@@ -4,4 +4,4 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 
 ## DiscourseDB Versions
 **Latest Stable Release**: <a href="https://github.com/DiscourseDB/discoursedb-core/releases/tag/RELEASE-TAG-discoursedb-core-0.5"><img src="https://img.shields.io/badge/Release-0.5-brightgreen.svg"/></a><br/>
-**Latest Developer Snapshot**: [0.6-SNAPSHOT](https://github.com/DiscourseDB/discoursedb-core)
+**Latest Developer Snapshot**: <a href="https://github.com/DiscourseDB/discoursedb-core/releases/tag/RELEASE-TAG-discoursedb-core-0.5"><img src="https://img.shields.io/badge/Release-0.6--SNAPSHOT-yellow.svg"/></a>(https://github.com/DiscourseDB/discoursedb-core)
