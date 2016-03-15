@@ -26,5 +26,5 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 * [discoursedb-api-rest](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-api-rest) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-api-rest/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-api-rest/javadoc/))
 
 ### Annotation
-* [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-annotation/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
-* [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-annotation-ui/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
+* [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
+* [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
