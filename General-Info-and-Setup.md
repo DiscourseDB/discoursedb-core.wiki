@@ -1,5 +1,3 @@
-# General Info and Setup
-
 DiscourseDB requires Java 8+ and Maven 3. Eclipse furthermore has to be configured to support [Lombok (see below)](https://github.com/DiscourseDB/discoursedb-core/blob/master/README.md#setting-up-eclipse-to-support-project-lombok) for full DiscourseDB compatibility.
 
 ## How to get DiscourseDB
