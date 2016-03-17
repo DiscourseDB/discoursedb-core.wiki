@@ -29,4 +29,4 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 * [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
 * [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
 
-**Note:** The apidocs (javadoc) of releases can be found in the module folders of the respective release branch.
+**Note:** The apidocs (javadoc) of releases can be found in the apidoc subfolder of each module folder in the respective release branch.
