@@ -2,7 +2,7 @@ This page contains instructions for DiscourseDB developers including DevOps deta
 
 ## Project architecture
 
-DiscourseDB Core is a multi-module maven project in a single Git repository. The root folder contains the parent pom which is resposinble for project-wide dependency management and for defining the sub-modules that belong to DiscourseDB Core. It is also the pom that is read by the continuous integration system (CI) and determines what is being built on a regular basis.
+DiscourseDB Core is a multi-module maven project in a single Git repository. The root folder contains the parent pom which is responsible for project-wide dependency management and for defining the sub-modules that belong to DiscourseDB Core. It is also the pom that is read by the continuous integration system (CI) and determines what is being built on a regular basis.
 
 ## Creating new modules
 To create a new module in eclipse, (1) check out DiscourseDB Core, (2) right click on the discoursedb-core project (3) select Maven > New Maven Module Project. Then follow the instructions. This will create a new module project and add it to the modules in the parent pom. 
@@ -12,8 +12,8 @@ To create a new module in eclipse, (1) check out DiscourseDB Core, (2) right cli
 ### Jenkins
 
 #### Builds
-Whenever new code is pushed to GitHub, [Jenkins](http://moon.lti.cs.cmu.edu:8080/) starts a new build of DiscourseDB.
-If the build succeeds, the new snapshot artifacts are deployed to Artifactory and from then on available for developers. Furthermore, the javadoc documentation is updated. 
+Whenever new code is pushed to GitHub, [Jenkins](http://moon.lti.cs.cmu.edu:8080/) starts a new build of DiscourseDB. This is not done via SCM polling, but with a GitHub web hook.
+If the build succeeds, the new snapshot artifacts are automatically deployed to Artifactory and from then on available for developers. Furthermore, the javadoc documentation is automatically updated. 
 
 Jenkins keeps up to 100 builds and provides statistics, style checks and bug analyses for each of them.
 
