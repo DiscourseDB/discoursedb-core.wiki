@@ -15,6 +15,6 @@ If the project definition has changed in the parent and a module (e.g. after pul
 ### My code produces an exception mentioning a detached entity.
 You are most likely accessing an entity object that you retrieved from DiscourseDB multiple times without wrapping the operations in a transactions. You should create a transactional method and run these operations within a transaction. See any Service class in any discoursedb-io-* module for examples.
 
-### I don't want DiscourseDB to update the schema of my existing database. How do I prevent it from creating or updating?
+### I don't want DiscourseDB to update the schema of my existing database. How do I prevent it from creating or updating databases?
 DiscourseDB is set up to automatically create or update the configured database. If a database with the given name did not exist on the server, a new DiscourseDB database is initialized. If one already existed, DiscourseDB checks whether the schema fits the data model and revises the schema if it didn't. This is triggered by the configuration property ```hibernate.hbm2ddl.auto = update```.
 You can change the behavior by overwriting this property in your [custom.properties](https://github.com/DiscourseDB/discoursedb-core/wiki/General-Info-and-Setup#configure-discoursedb). If you set the value to ```validate``` it will check the integrity of your schema but not automatically update it. Other possible values can be found in the hibernate documentation.
