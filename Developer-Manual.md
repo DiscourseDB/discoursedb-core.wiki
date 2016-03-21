@@ -25,3 +25,7 @@ In the menu on the left, select "Artifactory Release Staging". You can now adapt
 When this process completes, the release process is finished (since we do not split the process into "staging" and "promotion") There is no need to promote the release nor is it possible with the non-pro Artifactory.
 
 Note: Releases are created by the GitHub user "discoursedbcmu".
+
+![Release Step 1](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png)
+![Release Step 2](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png)
+![Release Step 3](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png)
