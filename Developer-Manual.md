@@ -26,6 +26,10 @@ When this process completes, the release process is finished (since we do not sp
 
 Note: Releases are created by the GitHub user "discoursedbcmu".
 
-![Release Step 1](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png)
-![Release Step 2](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png)
-![Release Step 3](https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png)
+<table width="100%" border="0">
+  <tr border="0">
+    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png"/><p>Step 1</p></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"/><p>Step 2</p></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"/><p>Step 3</p></td>
+  </tr>
+</table>
