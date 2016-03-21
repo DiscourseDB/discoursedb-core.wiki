@@ -31,5 +31,3 @@ This section lists modules that are part of the current DiscourseDB snapshot. Li
 ### Annotation
 * [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
 * [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
-
-**Note:** The apidocs (javadoc) of releases can be found in the apidoc subfolder of each module folder in the respective release branch.
