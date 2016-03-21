@@ -25,11 +25,10 @@ In the menu on the left, select "Artifactory Release Staging". You can now adapt
 When this process completes, the release process is finished (since we do not split the process into "staging" and "promotion") There is no need to promote the release nor is it possible with the non-pro Artifactory.
 
 Note: Releases are created by the GitHub user "discoursedbcmu".
-![Step1](img/release1.png)
 <table width="100%" border="0">
   <tr border="0">
-    <td align="center"><a href="https://github.com/discoursedb/discoursedb-core/blob/master/img//release1.png"><img height="100" src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png"/></a><p>Step 1</p></td>
-    <td align="center"><a href="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"><img height="100" src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"/></a><p>Step 2</p></td>
-    <td align="center"><a href="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"><img height="100" src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"/></a><p>Step 3</p></td>
+    <td align="center"><a href="img/release1.png"><img height="100" src="img/release1.png"/></a><p>Step 1</p></td>
+    <td align="center"><a href="img/release2.png"><img height="100" src="img/release2.png"/></a><p>Step 2</p></td>
+    <td align="center"><a href="img/release3.png"><img height="100" src="img/release3.png"/></a><p>Step 3</p></td>
   </tr>
 </table>
