@@ -1,6 +1,6 @@
 # DiscourseDB Core Wiki
 
-This wiki contains project-level documentation for DiscourseDB. Module level documentation is provided in the README.md files in each module folder. Links to the modules and their documenation can be found below. You can navigate the wiki using the **sidebar on the right** ➔
+This wiki contains project-level documentation for DiscourseDB. Module level documentation is provided in the README.md files in each module folder. Links to the modules and their documentation can be found below. You can navigate the wiki using the **sidebar on the right** ➔
 
 ## Versions
 * **Latest Stable Release**: <a href="https://github.com/DiscourseDB/discoursedb-core/releases/tag/RELEASE-TAG-discoursedb-core-0.5"><img src="https://img.shields.io/badge/Release-0.5-brightgreen.svg"/></a> ([schema visualization](https://github.com/DiscourseDB/discoursedb-schema/raw/master/0.5/DiscourseDBv05-RELEASE.pdf))
