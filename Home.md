@@ -8,7 +8,7 @@ This wiki contains project-level documentation for DiscourseDB. Module level doc
 
 ## Modules
 
-This section lists modules that are part of the current DiscourseDB snapshot. Links to repositories and documentation lead to the snapshot versions. Code and documentation of release versions can be found in the release branches.
+This section lists modules that are part of the current DiscourseDB **snapshot**. Links to repositories and documentation lead to the snapshot versions. Code and documentation of release versions can be found in the release branches.
 
 ### Core Data Model
 * [discoursedb-model](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-model) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-model/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-model/javadoc/))
