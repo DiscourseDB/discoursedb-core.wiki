@@ -28,8 +28,8 @@ Note: Releases are created by the GitHub user "discoursedbcmu".
 
 <table width="100%" border="0">
   <tr border="0">
-    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png"/><p>Step 1</p></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"/><p>Step 2</p></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"/><p>Step 3</p></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release1.png"/></a><p>Step 1</p></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release2.png"/></a><p>Step 2</p></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"><img src="https://raw.githubusercontent.com/DiscourseDB/discoursedb-core/master/img/release3.png"/></a><p>Step 3</p></td>
   </tr>
 </table>
