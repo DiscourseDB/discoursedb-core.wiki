@@ -13,9 +13,9 @@ To create a new module in eclipse, (1) check out DiscourseDB Core, (2) right cli
 
 #### Builds
 Whenever new code is pushed to GitHub, [Jenkins](http://moon.lti.cs.cmu.edu:8080/) starts a new build of DiscourseDB. This is not done via SCM polling, but with a GitHub web hook.
-If the build succeeds, the new snapshot artifacts are automatically deployed to Artifactory and from then on available for developers. Furthermore, the javadoc documentation is automatically updated. 
+If the build succeeds, the new snapshot artifacts are automatically deployed to Artifactory and from then on available to developers. Furthermore, the javadoc documentation is automatically updated. 
 
-Jenkins keeps up to 100 builds and provides statistics, style checks and bug analyses for each of them.
+Jenkins is configured to keep up to 100 builds and provides statistics, style checks and bug analyses for each of them.
 
 #### Creating a Release with Jenkins
 Before creating a new release, make sure the current snapshot does not have any snapshot dependencies. If a module has a snapshot dependency, either replace it with a stable version or - if not possible, exclude the module from the release (i.e. remove the module from the core pom, commit, release, add module back to the core pom in the new snapshot).
