@@ -120,7 +120,19 @@ After this setup, if eclipse reports that your project definitions are outdated,
 ### Database Server
 DiscourseDB requires a database server. The BaseConfiguration is configured for MySQL, but you can use other relations DBMS and adapt the configuration accordingly. The following instruction will assume a MySQL setup.
 
-### UTF8 (MB4) Support
+### UTF8 Client Configuration (in case of encoding errors)
+DiscourseDB uses utf8mb4 encoding to support 4-byte UTF-8 characters. A correctly configured client should be able to submit 4-byte UTF8 data and it should get stored correctly. If problems still occur, you might have to override the encoding setting submitted by the client side. To achieve this, add the following lines in the appropriate sections of your my.cnf. The server should then correctly accept 4-byte UTF8 data from the client.
+
+```
+[client]
+default-character-set = utf8mb4
+[mysqld]
+character-set-client-handshake = FALSE
+[mysql]
+default-character-set = utf8mb4
+```
+
+### Set UTF8MB4 as default encoding (optional)
 DiscourseDB is configured to create a new database in case the database provided in the configuration does not exist. The database will be created with the default character encoding defined in the server configuration. We recommend either to (1) manually create an empty database the database with UTF8MB$ encoding and have DiscourseDB use this database or (2) change the configuration of MySQL to use UTF8MB4 by default so newly created databases will use this encoding. If you don't do that, DiscourseDB will still create tables in the correct encoding, but any tables you might add will have the default encoding.
 
 (1) ```CREATE DATABASE discoursedb
@@ -135,19 +147,7 @@ character-set-server=utf8mb4
 collation-server=utf8mb4_unicode_ci
 ```
 
-### UTF8 Client Configuration
-With the mysqld configured to use UTF8MB4, a correctly configured client should be able to submit 4-byte UTF8 data and it should get stored correctly. If problems still occur, you might have to override the encoding setting submitted by the client side. To achieve this, add the following lines in the appropriate sections of your my.cnf. The server should then correctly accept 4-byte UTF8 data from the client.
-
-```
-[client]
-default-character-set = utf8mb4
-[mysqld]
-character-set-client-handshake = FALSE
-[mysql]
-default-character-set = utf8mb4
-```
-
-### Use new InnoDB Filesystem and row format
+### Use new InnoDB Filesystem and row format (optional)
 
 Furthermore, we encourage you to configure your mysql server to use the new Barracuda file format instead of the old Antelope file format. This allows DiscourseDB to store rows in a DYNAMIC rather than COMPACT format.
 To configure your server for this file format, add the following lines to the [mysqld] section of your my.cnf
