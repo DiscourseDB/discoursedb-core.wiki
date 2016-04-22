@@ -138,12 +138,14 @@ collation-server=utf8mb4_unicode_ci
 ### UTF8 Client Configuration
 With the mysqld configured to use UTF8MB4, a correctly configured client should be able to submit 4-byte UTF8 data and it should get stored correctly. If problems still occur, you might have to override the encoding setting submitted by the client side. To achieve this, add the following lines in the appropriate sections of your my.cnf. The server should then correctly accept 4-byte UTF8 data from the client.
 
+```
 [client]
 default-character-set = utf8mb4
 [mysqld]
 character-set-client-handshake = FALSE
 [mysql]
 default-character-set = utf8mb4
+```
 
 ### Use new InnoDB Filesystem and row format
 
