@@ -128,8 +128,18 @@ DiscourseDB is configured to create a new database in case the database provided
 
 or
 
-(2) in my.cnf, add the following configuration
+(2) in my.cnf, add the following configuration int the [mysqld] section
 ```
 character-set-server=utf8mb4
 collation-server=utf8mb4_unicode_ci
 ```
+
+Furthermore, we encourage you to configure your mysql server to use the new Barracuda file format instead of the old Antelope file format. This allows DiscourseDB to store rows in a DYNAMIC rather than COMPACT format.
+To configure your server for this file format, add the following lines to the [mysqld] section of your my.cnf
+
+```
+innodb_file_format=Barracuda
+innodb_file_per_table=1
+```
+
+A newly created DiscourseDB database will then automatically make use of the new format and store rows Dynamically. Otherwise, they will be stored "COMPACT"
