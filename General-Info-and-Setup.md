@@ -120,16 +120,16 @@ After this setup, if eclipse reports that your project definitions are outdated,
 ### Database Server
 DiscourseDB requires a database server. The BaseConfiguration is configured for MySQL, but you can use other relations DBMS and adapt the configuration accordingly. The following instruction will assume a MySQL setup.
 
-DiscourseDB is configured to create a new database in case the database provided in the configuration does not exist. The database will be created with the default character encoding defined in the server configuration. We recommend either to (1) manually create an empty database the database with UTF8 encoding and have DiscourseDB use this database or (2) change the configuration of MySQL to use UTF8 by default so newly created databases will use this encoding.
+DiscourseDB is configured to create a new database in case the database provided in the configuration does not exist. The database will be created with the default character encoding defined in the server configuration. We recommend either to (1) manually create an empty database the database with UTF8MB$ encoding and have DiscourseDB use this database or (2) change the configuration of MySQL to use UTF8MB4 by default so newly created databases will use this encoding. If you don't do that, DiscourseDB will still create tables in the correct encoding, but any tables you might add will have the default encoding.
 
 (1) ```CREATE DATABASE discoursedb
-  DEFAULT CHARACTER SET utf8
-  DEFAULT COLLATE utf8_general_ci;```
+  DEFAULT CHARACTER SET utf8mb4
+  DEFAULT COLLATE utf8mb4_unicode_ci;```
 
 or
 
 (2) in my.cnf, add the following configuration
 ```
-character-set-server=utf8
-collation-server=utf8_general_ci
+character-set-server=utf8mb4
+collation-server=utf8mb4_unicode_ci
 ```
