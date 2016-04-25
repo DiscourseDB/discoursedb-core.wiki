@@ -127,6 +127,7 @@ DiscourseDB uses utf8mb4 encoding to support 4-byte UTF-8 characters. A correctl
 [client]
 default-character-set = utf8mb4
 [mysqld]
+default-character-set = utf8mb4
 character-set-client-handshake = FALSE
 [mysql]
 default-character-set = utf8mb4
