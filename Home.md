@@ -29,5 +29,6 @@ This section lists modules that are part of the current DiscourseDB **snapshot**
 * [discoursedb-api-rest](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-api-rest) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-api-rest/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-api-rest/javadoc/))
 
 ### Annotation
+* [discoursedb-annotation-io-brat](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-io-brat) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-io-brat/javadoc/))
 * [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
 * [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
