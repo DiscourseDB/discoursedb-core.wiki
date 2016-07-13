@@ -24,6 +24,7 @@ This section lists modules that are part of the current DiscourseDB **snapshot**
 * [discoursedb-io-edx](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-edx) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-io-edx/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-io-edx/javadoc/))
 * [discoursedb-io-classroomsalon](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-classroomsalon) 
 * [discoursedb-io-habworlds](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-habworlds) 
+* [discoursedb-io-twitter](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-io-twitter) 
 
 ### Web API
 * [discoursedb-api-rest](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-api-rest) ([readme](https://github.com/DiscourseDB/discoursedb-core/blob/master/discoursedb-api-rest/README.md)) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-api-rest/javadoc/))
