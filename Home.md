@@ -31,5 +31,6 @@ This section lists modules that are part of the current DiscourseDB **snapshot**
 
 ### Annotation
 * [discoursedb-annotation-io-brat](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-io-brat) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-io-brat/javadoc/))
+* [discoursedb-annotation-io-lightside](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-io-lightside) 
 * [discoursedb-annotation](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation/javadoc/))
 * [discoursedb-annotation-ui](https://github.com/DiscourseDB/discoursedb-core/tree/master/discoursedb-annotation-ui) ([javadoc](http://moon.lti.cs.cmu.edu:8080/job/DiscourseDB/edu.cmu.cs.lti$discoursedb-annotation-ui/javadoc/))
