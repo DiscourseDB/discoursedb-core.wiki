@@ -2,7 +2,7 @@
 
 ## Multi-user support and security
 ### Multiple annotators
-The AnnotationInstances have a relationship with SystemUsers indicating the creator of the annotator. There is not yet any support in the service layer to retrieve or the brat interface to manage multiple annotators - e.g. to only list annotations of a particular user or to compare annotations from multiple users.
+AnnotationInstances maintain a relationship with SystemUsers indicating the creator of the annotator. There is not yet any support in the service layer to retrieve or the brat interface to manage multiple annotators - e.g. to only list annotations of a particular user or to compare annotations from multiple users.
 This functionality should be integrated with efforts to manage multiple system users along with authentication and access permissions (see below)
 
 ###Multiple system users with authentication and permission management
