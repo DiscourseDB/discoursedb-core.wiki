@@ -4,7 +4,7 @@
 * [Developer Manual](https://github.com/DiscourseDB/discoursedb-core/wiki/Developer-Manual)
 * [How to build a new data converter](https://github.com/DiscourseDB/discoursedb-core/wiki/How-to-build-a-new-data-converter)
 * [Future Plans](https://github.com/DiscourseDB/discoursedb-core/wiki/Future)
-* [Multi User Support](https://github.com/DiscourseDB/discoursedb-core/wiki/multiuser)
+* [Multi User Support](https://github.com/DiscourseDB/discoursedb-core/wiki/Multi-User-Support)
 * [FAQ](https://github.com/DiscourseDB/discoursedb-core/wiki/faq)
 
 ***
