@@ -2,6 +2,8 @@ We currently have ad-hoc "types" for entities in the database, that are differen
 These could be unified into a simpler universal set of types, at the risk of losing some specificity for each dataset.
 What follows is a proposed renaming from existing specific types to more universal generic types.  These could simply be changed, or maybe we could have *two* type fields for each entity: a generic and a specific type.
 
+(to do: add table for each entity, including annotations and features; add proposed definition/criterion of each generic type)
+
 | Entity | Generic type | Specific types |
 | ------ | ------ | ---- |
 | Contribution | THREAD_STARTER | THREAD_STARTER, NODE_ACTIVITY, TWEET |
