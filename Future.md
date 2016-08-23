@@ -16,3 +16,5 @@ Importing large amounts of data often takes a very long time with the current wa
 
 ## Annotation Type Systems
 The annotation system in DiscourseDB is very flexible and makes no assumptions about the types of annotations that can be stored. In a practical environment, we most likely would like to know about the structure of the annotations employed in a particular instance of DiscourseDB. This could be achieved with an external type system which informs the user of available or possible annotations on a particular dataset and which can be used for integrity checks (are there annotations that are not defined in the schema? are all annotations valid?)
+
+## Full Text Search
