@@ -5,7 +5,7 @@
 * [How to build a new data converter](https://github.com/DiscourseDB/discoursedb-core/wiki/How-to-build-a-new-data-converter)
 * [Future Plans](https://github.com/DiscourseDB/discoursedb-core/wiki/Future)
     * [Multi User Support](https://github.com/DiscourseDB/discoursedb-core/wiki/Multi-User-Support)
-    * [Type Simplification](https://github.com/DiscourseDB/discoursedb-core/wiki/Type-Standardization)
+    * [Type Standardization](https://github.com/DiscourseDB/discoursedb-core/wiki/Type-Standardization)
 * [FAQ](https://github.com/DiscourseDB/discoursedb-core/wiki/faq)
 
 ***
