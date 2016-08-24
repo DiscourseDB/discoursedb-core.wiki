@@ -2,6 +2,9 @@
 
 This wiki contains project-level documentation for DiscourseDB. Module level documentation is provided in the README.md files in each module folder. Links to the modules and their documentation can be found below. You can navigate the wiki using the **sidebar on the right** ➔
 
+## License
+All DiscourseDB modules are licensed under the [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt)
+
 ## Versions
 * **Latest Stable Release**: <a href="https://github.com/DiscourseDB/discoursedb-core/releases/tag/discoursedb-core-0.6"><img src="https://img.shields.io/badge/Release-0.6-brightgreen.svg"/></a> 
 * **Latest Developer Snapshot**: <a href="https://github.com/DiscourseDB/discoursedb-core"><img src="https://img.shields.io/badge/Snapshot-0.7--SNAPSHOT-yellow.svg"/></a>
