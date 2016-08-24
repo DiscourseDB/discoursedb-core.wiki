@@ -14,13 +14,13 @@ What follows is a proposed renaming from existing specific types to more univers
 |  | FORUM_CONTAINER | GITHUB_REPO, GITHUB_OWNER_REPOS | An area where discussion forums exist, but you have to drill down further to see them |
 |  | FORUM | THREAD, SUBFORUM, GITHUB_ISSUE, GITHUB_PUSH, PIAZZA_QUESTION, FORUM  | Discussion where contributions are tied to previous ones as replies.  Could be linear or a tree structure |
 |  | CHATROOM | CHATROOM, TALK_PAGE, PROSOLO_SOCIAL_ACTIVITY | Like a thread but the only organization is strict temporal sequence.  Contributions are short, informal, and cannot be revised. |
+|  | TALK_PAGE | TALK_PAGE | A discussion where users edit a common shared document, so positioning, boundaries, and history of contributions may be a little informal and hard to parse. |
 |  | UNKNOWN | PROSOLO_COURSE_CREDENTIALS, PIAZZA_NOTE | &#x1F534; I don't know what these are. |
 |  | BLOG | PROSOLO_BLOG | A sequence of contributions whose only organization is temporal sequence.  Edited, long, more formal language. |
 | | | |
 | Discourse Part Relation | SUBPART | SUBPART, TALK_PAGE_HAS_DISCUSSION | Used for connecting up a hierarchy of FORUM_CONTAINERS, with FORUMs as the leaves of the tree. |
 | | | | 
-| Discourse Relation | | | N.B. these are relations between contributions; they're called "DiscourseRelations"
-to reflect linguistics terminology |
+| Discourse Relation | | | N.B. these are relations between contributions; they're called "DiscourseRelations" to reflect linguistics terminology |
 | | REPLY | REPLY, COMMENT | Response to another contribution; the next one in a thread |
 | | DESCENDENT | DESCENDENT | Ties a contribution to the top of a thread it is part of, rather than the previous contribution |
 | | RESHARE | RESHARE | Repetition of another contribution, to a new audience (e.g. a retweet) |
