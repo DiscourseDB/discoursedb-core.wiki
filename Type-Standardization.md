@@ -27,6 +27,9 @@ What follows is a proposed renaming from existing specific types to more univers
 | | REFER | REFER | User refers to a DiscoursePart in the text of a contribution.  That contribution should be identified somehow in an annotation attached to this DiscoursePartInteraction |
 | | UNKNOWN | READY, UNREADY | &#x1F534; Not sure what these are |
 | | CONTEXT_ACTION | FORK_FROM, GIT_PULL_REQUEST_MERGE, GIT_ISSUE_CLOSE | User does something domain-specific with the context of this discoursePart |
+| | | |
+| Annotation | DEGENERATE | | Used to tag "stub" items that are outside the dataset, but for which the relation they participate in is not.  For example if a user of interest WATCHed a Github project outside the data set, we introduce that outside project as an empty, isolated DiscoursePart with a DEGENERATE annotation. |
+|  | URL | | For outside web pages that we've identified as relevant to a project, and are cached as a non-database part of the project |
 
 
 
