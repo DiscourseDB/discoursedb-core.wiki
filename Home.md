@@ -9,6 +9,10 @@ All DiscourseDB modules are licensed under the [GPLv2](https://www.gnu.org/licen
 * **Latest Stable Release**: <a href="https://github.com/DiscourseDB/discoursedb-core/releases/tag/discoursedb-core-0.6"><img src="https://img.shields.io/badge/Release-0.6-brightgreen.svg"/></a> 
 * **Latest Developer Snapshot**: <a href="https://github.com/DiscourseDB/discoursedb-core"><img src="https://img.shields.io/badge/Snapshot-0.7--SNAPSHOT-yellow.svg"/></a>
 
+## Setting up eclipse for DiscourseDB development
+
+Setup instructions can be found [in this document](https://github.com/DiscourseDB/discoursedb-core/raw/master/EclipseSetup.pdf)
+
 ## Modules
 
 This section lists modules that are part of the current DiscourseDB **snapshot**. Links to repositories and documentation lead to the snapshot versions. Code and documentation of release versions can be found in the release branches.
