@@ -1,5 +1,7 @@
 This page contains instructions for DiscourseDB developers including DevOps details. Users of DiscourseDB should might want to look at the other pages provided in this wiki, in particular the [general overview and setup](https://github.com/DiscourseDB/discoursedb-core/wiki/General-Info-and-Setup) page.
 
+You can find instructions for how to set up eclipse for DiscourseDB development in [this document](https://github.com/DiscourseDB/discoursedb-core/raw/master/EclipseSetup.pdf)
+
 ## Project architecture
 
 DiscourseDB Core is a multi-module maven project in a single Git repository. The root folder contains the parent pom which is responsible for project-wide dependency management and for defining the sub-modules that belong to DiscourseDB Core. It is also the pom that is read by the continuous integration system (CI) and determines what is being built on a regular basis.
