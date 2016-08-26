@@ -7,17 +7,16 @@ We need to have a clear mapping between the high-level entities in DiscourseDB (
 <dd>Projects are the highest level in DataShop's hierarchy, and are the unit of granularity
 at which DataShop users can be granted permission to view data.  Proposal: add a project table
 to DiscourseDB.  A Project may have one or more (but typically just one) Discourse, and one or
-more DataSets.  Data would not be linked between different projects; e.g. if the same tweet or
-the same participant appears in two Projects, they should have two database entries.  Project
+more DataSets.  Project
 would be a table in DiscourseDB, with high level data such as an id number, description, PI, 
 IRB identifiers, etc.</dd>
 <dt>Dataset</dt>
 <dd>This is the smallest unit of data to which access can be controlled within DiscourseDB.  There can be multiple DataSets in a Project.  For example, a MOOC dataset might include a DataSet of all conversations exported from the MOOC itself, and another DataSet of tweets by the MOOC students. (Currently, DataSet is a string field in the DataSource table;
 this would become its own table and the DataSources would refer to DataSet by an index.)</dd>
 <dt>Project-Dataset table</dt>
-<dd>This many-to-many index table maps Projects to DataSets, and the mapping is governed by permissions we want to grant.  In the MOOC example above, suppose the MOOC data requires a special agreement to access, but the Twitter data is public.  Then we might create one Project called "MOOC-PRIVATE" that contains both datasets, and "MOOC-TWITTER-ONLY" that contains only the twitter data.  The two Projects would be listed separately in DataShop, but DataShop's interface would access both through the same REST API.  The Twitter DataSet would only be stored once, but it would appear twice on the DataShop site.
+<dd>This many-to-many index table will map Projects to DataSets, and the mapping will be governed by permissions we want to grant.  In the MOOC example above, suppose the MOOC-internal data requires a special agreement to access, but the Twitter data is public.  Then we might create one Project called "MOOC-ALL-PRIVATE" that points to both datasets, and "MOOC-TWITTER-ONLY" that points only to the twitter data.  The two Projects would be listed separately in DataShop, but DataShop's interface would access either project through the same REST endpoint.  The Twitter DataSet would only be stored once, but it would appear twice on the DataShop site.
 <dt>Discourse</dt>
-<dd>This would continue to be a theoretical grouping of related language use by a community, but would not be directly responsible for access permissions.  For convenience, though, there is a way in Spring to automatically generate a table mapping Discourses to Projects by tracing what Projects the Discourse's DiscourseParts belong to.</dd>
+<dd>This would continue to be a theoretical grouping of related language use by a community, but would not be directly responsible for access permissions.  For convenience, though, there is a way in Spring to automatically generate a table mapping Discourses to Projects by tracing what Projects the Discourse's DiscourseParts belong to.  Most of the time, there will be a one-to-one tie between Discourse and Project; exceptions would be special projects granting limited access as described above, or situations where subsections of the data are broken into different Discourses for clarity.</dd>
 <dt>SystemUser</dt>
 <dd>This already exists -- a list of researcher users.  In the future it will contain whatever tokens and identifiers we need to associate these entries with Google OpenID or InCommon SAML records.
 <dt>Annotations</dt>
@@ -29,8 +28,8 @@ this would become its own table and the DataSources would refer to DataSet by an
 Spring Security provides a pretty general mechanism where we can swap out particular ways of identifying users, but expose them to DiscourseDB code in the same way (via a Java Bean object that knows the current user).  So we can start implementing researcher-specific behavior before it's decided how we will share identities with DataShop.
 
 * Short term: we can use a dummy authentication method/honor system for workshops etc. where the user simply types in a name, and we use that to control visibility of Annotations as described above
-* Medium term: We can add Google OpenID authentication, implement the Project and Dataset tables as described above, and add a Project identifier to the REST API. This will let us serve up multiple unrelated projects on the same server without them being all intertwingled as they are now.
-* Long term: We should then be prepared for integration with DataShop.  Still need to research if there are critical differences in how the flow of authentication happens between OpenID (Google) and SAML (InCommon).
+* Medium term: We can add Google OpenID authentication, implement the Project and Dataset tables as described above, and add a Project identifier to all invocations of the REST API. This will let us serve up multiple unrelated projects on the same server without them being all intertwingled as they are now.
+* Long term: We should then be prepared for integration with DataShop.  Still need to research if there are critical differences in how the flow of authentication happens between OpenID (Google) and SAML (InCommon), and how we will stay in sync with them about who has access to what.
 
 # Security infrastructure
 
