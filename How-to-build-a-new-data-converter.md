@@ -14,6 +14,19 @@ TODO: this page will contain a generic overview of the necessary steps for creat
 
 ## Basic structure of a converter
 
+The following files are needed; use equivalent files in other converters as a guide:
+* edu.cmu.cs.lti.discoursedb.io.<importer name> package containing a package-info.java file.  
+* <importer>Converter.java, <importer>ConverterApplication.java, <importer>ConverterService.java
+
+The ConverterApplication class just fires up Spring and collects command-line arguments
+
+The Converter class organizes the large scale task of reading in data and calling ConverterService with
+that data to put into the DiscourseDB database.
+
+ConverterService and Converter need to be separate because the service is marked as @Transactional.  Everything in it happens in a single database transaction.  So the boundary between these two classes helps you divide up separate, atomic changes to the database. The converter will get bogged down if a "service" method tries to do everything; but if everything is done in the Converter class, an error could leave it out of sync.
+
+(I might be wrong about the details of this tradeoff -- this is how I understand the way Oliver set up this pattern though).
+
 ## Implementation details
 
 ## A step-by-step Example (might be outdated)
