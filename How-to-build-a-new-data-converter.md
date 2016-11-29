@@ -3,7 +3,12 @@ TODO: this page will contain a generic overview of the necessary steps for creat
 ## Preparatory Steps: Create and configure new Maven Module
 * Check out github.com/discoursedb/discoursedb-core into Eclipse as a Maven project
 * Right click the discoursedb-core project in Eclipse package explorer, click New Project, and choose Maven Module
+* Add this dependency to the project's pom.xml:
 
+    <dependency>
+        <groupId>edu.cmu.cs.lti</groupId>
+        <artifactId>discoursedb-model</artifactId>
+    </dependency>
 
 ## Basic structure of a converter
 
