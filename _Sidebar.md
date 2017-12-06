@@ -1,6 +1,7 @@
 ### DiscourseDB Wiki
 * [Home](https://github.com/DiscourseDB/discoursedb-core/wiki)
 * [General Info and Setup](https://github.com/DiscourseDB/discoursedb-core/wiki/General-Info-and-Setup)
+* [Web server setup](https://github.com/DiscourseDB/discoursedb-core/wiki/Setting-up-web-access-to-DiscourseDB)
 * [Developer Manual](https://github.com/DiscourseDB/discoursedb-core/wiki/Developer-Manual)
 * [How to build a new data converter](https://github.com/DiscourseDB/discoursedb-core/wiki/How-to-build-a-new-data-converter)
 * [Future Plans](https://github.com/DiscourseDB/discoursedb-core/wiki/Future)
